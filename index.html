@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+
+    <!-- Modern Normalaizer -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aboreto&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Coffe JOY</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-wrapper container">
+        <a href="" class="header-logo">
+          <svg class="header-logo-icon" width="84" height="36">
+            <use href="/img/images.svg#icon-logo"></use>
+          </svg>
+        </a>
+
+        <!-- btn menu -->
+        <button
+          id="mob-menu"
+          class="mobile-menu-btn"
+          type="button"
+          aria-label="Mobile menu button"
+        >
+          <svg class="mobile-menu-icon" width="24" height="24">
+            <use href="/img/images.svg#icon-menu"></use>
+          </svg>
+        </button>
+
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li class="header-nav-item">
+              <a href="#welcome">About us</a>
+            </li>
+            <li class="header-nav-item">
+              <a href="#quality">Benefits</a>
+            </li>
+            <li class="header-nav-item">
+              <a href="#experience">Gallery</a>
+            </li>
+            <li class="header-nav-item">
+              <a href="#testimonial">Testimonial</a>
+            </li>
+            <li class="header-nav-item">
+              <a href="#location">Location</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title">Savor the Essence of Specialty Coffee</h1>
+            <p class="hero-text">
+              At CoffeeJoy, we believe every cup tells a story. Join us in
+              exploring the rich flavors and aromas of our carefully curated
+              coffee selections.
+            </p>
+            <div class="hero-wrapper-btn">
+              <a href="#quality" class="hero-button">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Welcome -->
+      <section id="welcome" class="welcome">
+        <div class="welcome-content container">
+          <div class="about-welcome">
+            <div class="left-column">
+              <p class="welcome-heading">Welcome</p>
+              <h2 class="welcome-subheading">
+                Our Journey: Passion for Quality Coffee
+              </h2>
+            </div>
+            <div class="right-column">
+              <p class="welcome-text">
+                At CoffeeJoy, we believe that every cup tells a story. Our
+                mission is to bring you the finest coffee experiences, crafted
+                with care and dedication. We are committed to sourcing
+                high-quality beans and roasting them to perfection, ensuring
+                each sip is a delight.
+              </p>
+
+              <button class="location-btn" type="button">
+                <a href="#location" class="location-btn">
+                  Find location
+                  <svg class="location-btn-icon" width="24" height="24">
+                    <use href="/img/images.svg#icon-map-pin"></use>
+                  </svg>
+                </a>
+              </button>
+            </div>
+          </div>
+          <picture class="welcome-img">
+            <!-- desktop -->
+            <source
+              srcset="
+                ./img/desktop/welcome-desktop@1x-min.png 1x,
+                ./img/desktop/welcome-desktop@2-min.webp 2x
+              "
+              media="(min-width: 1440px)"
+            />
+            <!-- tablet -->
+            <source
+              srcset="
+                ./img/tabelet/welcome-tablet1x-min.png 1x,
+                ./img/tabelet/welcome-tablet2x-min.png 2x
+              "
+              media="(min-width: 768px)"
+            />
+            <!-- mobile -->
+            <source
+              srcset="
+                ./img/mobile/welcome-phone@1x.png 1x,
+                ./img/mobile/welcome-phone@2x.png 2x
+              "
+              media="(max-width: 767px)"
+            />
+            <img
+              loading="lazy"
+              src="./img/desktop/welcome-desktop@1x-min.png"
+              alt="Barista preparing coffee with care"
+            />
+          </picture>
+        </div>
+      </section>
+
+      <!-- Quality -->
+      <section class="quality" id="quality">
+        <div class="container quality-container">
+          <div class="quality-header-wrapper">
+            <p class="name-section-quality">Quality</p>
+            <h2 class="quality-header">
+              Why CoffeeJoy Stands Out <br />from the Rest
+            </h2>
+            <p class="main-discription-quality">
+              At CoffeeJoy, we pride ourselves on delivering the freshest
+              roasted coffee, crafted with care by our skilled baristas. Our
+              flexible subscription plans ensure that your coffee experience is
+              tailored to your needs.
+            </p>
+          </div>
+          <ul class="quality-list quality-first">
+            <li class="quality-list-item">
+              <picture class="quality-img-set">
+                <source
+                  media="(max-width: 767px)"
+                  srcset="
+                    ./img/mobile/quality1-phone@1x.png 1x,
+                    ./img/mobile/quality1-phone@2x.png 2x
+                  "
+                />
+                <source
+                  media="(max-width: 1139px)"
+                  srcset="
+                    ./img/tabelet/quality1-tablet@1x-min.png 1x,
+                    ./img/tabelet/quality1-tablet@2x-min.png 2x
+                  "
+                />
+                <source
+                  media="(min-width: 1140px)"
+                  srcset="
+                    ./img/desktop/quality1-desktop@1x-min.png 1x,
+                    ./img/desktop/quality1-desktop@2x-min.png 2x
+                  "
+                />
+                <img
+                  loading="lazy"
+                  class="quality-img"
+                  src="./img/desktop/quality1-desktop-min.png"
+                  alt="Fresh-Roasted Coffee"
+                />
+              </picture>
+              <div class="wrapper-item">
+                <h3 class="name-quality">
+                  Fresh-Roasted Coffee for Every Taste
+                </h3>
+                <p class="discription-quality">
+                  Savor the rich flavors of our expertly sourced beans.
+                </p>
+              </div>
+            </li>
+            <li class="quality-list-item">
+              <picture class="quality-img-set">
+                <source
+                  media="(max-width: 767px)"
+                  srcset="
+                    ./img/mobile/quality2-phone@1x.png 1x,
+                    ./img/mobile/quality2-phone@2x.png 2x
+                  "
+                />
+                <source
+                  media="(max-width: 1139px)"
+                  srcset="
+                    ./img/tabelet/quality2-tablet@1x-min.png 1x,
+                    ./img/tabelet/quality2-tablet@2x-min.png 2x
+                  "
+                />
+                <source
+                  media="(min-width: 1140px)"
+                  srcset="
+                    ./img/desktop/quality2-desktop@1x-min.png 1x,
+                    ./img/desktop/quality2-desktop@2x-min.png 2x
+                  "
+                />
+                <img
+                  loading="lazy"
+                  class="quality-img"
+                  src="./img/desktop/quality2-desktop-min.png"
+                  alt="Expert Baristas"
+                />
+              </picture>
+              <div class="wrapper-item">
+                <h3 class="name-quality">
+                  Expert Baristas Crafting Your Perfect Brew
+                </h3>
+                <p class="discription-quality">
+                  Our baristas are passionate about coffee and skilled in their
+                  craft.
+                </p>
+              </div>
+            </li>
+            <li class="quality-list-item quality-last">
+              <picture class="quality-img-set">
+                <source
+                  media="(max-width: 767px)"
+                  srcset="
+                    ./img/mobile/quality3-phone@1x.png 1x,
+                    ./img/mobile/quality3-phone@2x.png 2x
+                  "
+                />
+                <source
+                  media="(max-width: 1139px)"
+                  srcset="
+                    ./img/tabelet/quality3-tablet@1x-min.png 1x,
+                    ./img/tabelet/quality3-tablet@2x-min.png 2x
+                  "
+                />
+                <source
+                  media="(min-width: 1140px)"
+                  srcset="
+                    ./img/desktop/quality3-desktop@1x-min.png 1x,
+                    ./img/desktop/quality3-desktop@2x-min.png 2x
+                  "
+                />
+                <img
+                  loading="lazy"
+                  class="quality-img"
+                  src="./img/desktop/quality3-desktop-min.png"
+                  alt="Cozy Atmosphere"
+                />
+              </picture>
+              <div class="wrapper-item">
+                <h3 class="name-quality">Cozy Atmosphere</h3>
+                <p class="discription-quality">
+                  We dont&#8217;t just serve coffee — we create a warm and
+                  welcoming space where every cup feels like home.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section-experience" id="experience">
+        <div class="container experience-container">
+          <div class="section-title">
+            <h2 class="experience-title">Coffee Moments</h2>
+            <p class="experience-text">
+              Experience the warmth and community of CoffeeJoy.
+            </p>
+          </div>
+          <ul class="experience-list">
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment1-desktop@1x-min.png 1x,
+                      ./img/desktop/moment1-desktop@2x-min.png 2x
+                    "
+                  />
+
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment1-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment1-tablet@2x-min.png 2x
+                    "
+                  />
+
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment1-phone@1x.png 1x,
+                      ./img/mobile/moment1-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment1-desktop-min.png"
+                    alt="A close-up of a ceramic cup with a latte and delicate leaf-shaped foam art, placed on a rustic wooden table. Soft morning sunlight falls diagonally across the surface, casting warm shadows. Minimalistic setup with a linen napkin and small spoon nearby. Background softly blurred."
+                    width="416"
+                    height="416"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment2-desktop@1x-min.png 1x,
+                      ./img/desktop/moment2-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment2-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment2-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment2-phone@1x.png 1x,
+                      ./img/mobile/moment2-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment2-desktop-min.png"
+                    alt="A breakfast scene with a filter coffee in a glass server, a small ceramic mug, and a plate with a croissant and butter. Everything sits on a brown tablecloth beside a window. Bright but soft natural light, subtle shadows, and an overall quiet morning vibe."
+                    width="416"
+                    height="416"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment3-desktop@1x-min.png 1x,
+                      ./img/desktop/moment3-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment3-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment3-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment3-phone@1x.png 1x,
+                      ./img/mobile/moment3-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment3-desktop-min.png"
+                    alt="A quiet caf&#233; corner with a beige armchair and a small round wooden table. On the table - a cappuccino in a matte cup and an open book. Natural window light illuminates the scene. Neutral tones, cozy atmosphere, no people, just the setting."
+                    width="416"
+                    height="234"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment4-desktop@1x-min.png 1x,
+                      ./img/desktop/moment4-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment4-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment4-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment4-phone@1x.png 1x,
+                      ./img/mobile/moment4-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment4-desktop-min.png"
+                    alt="Hands of a barista gently pouring a rich espresso shot into a ceramic cup. The caf&#233; background is softly blurred, with visible coffee tools like a tamper and milk pitcher. Warm lighting, dark wood counter, artisanal feel. Emphasis on process and craft."
+                    width="416"
+                    height="234"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment5-desktop@1x-min.png 1x,
+                      ./img/desktop/moment5-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment5-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment5-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment5-phone@1x.png 1x,
+                      ./img/mobile/moment5-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment5-desktop-min.png"
+                    alt="A wide view of the CoffeeJoy interior - wooden furniture, soft cushions, warm pendant lights, and green plants on shelves. A few people in the background enjoying coffee, blurred slightly to focus on the space. Overall mood&#58; warm, welcoming, and design-conscious."
+                    width="416"
+                    height="416"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment6-desktop@1x-min.png 1x,
+                      ./img/desktop/moment6-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment6-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment6-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment6-phone@1x.png 1x,
+                      ./img/mobile/moment6-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment6-desktop-min.png"
+                    alt="Two coffee cups on a small round table outdoors, surrounded by potted plants and greenery. The table is wooden, with sunlight filtered through leaves. Minimal accessories - perhaps one hand reaching for the cup, the rest of the scene calm and framed in warm tones."
+                    width="416"
+                    height="416"
+                  />
+                </picture>
+              </div>
+            </li>
+
+            <li class="experience-item">
+              <div class="experience-thumb">
+                <picture>
+                  <!-- Desktop screen -->
+                  <source
+                    media="(min-width: 1440px)"
+                    srcset="
+                      ./img/desktop/moment7-desktop@1x-min.png 1x,
+                      ./img/desktop/moment7-desktop@2x-min.png 2x
+                    "
+                  />
+                  <!-- Tablet screen -->
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./img/tabelet/moment7-tablet@1x-min.png 1x,
+                      ./img/tabelet/moment7-tablet@2x-min.png 2x
+                    "
+                  />
+                  <!-- Mobile screen -->
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/mobile/moment7-phone@1x.png 1x,
+                      ./img/mobile/moment7-phone@2x.png 2x
+                    "
+                  />
+                  <img
+                    loading="lazy"
+                    class="experience-item-img"
+                    src="./img/desktop/moment7-desktop-min.png"
+                    alt="A takeaway coffee cup with a kraft sleeve and CoffeeJoy branding placed on a wooden bench in a park. Nearby - a linen tote bag and a book partially sticking out. Early morning sunlight filters through the trees, creating soft, dappled shadows. Natural, earthy tones. Calm, slow-morning mood with no people in frame."
+                    width="416"
+                    height="416"
+                  />
+                </picture>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Subscribe -->
+      <section class="subscribe-section">
+  <div class="subscribe-container container">
+    <div class="subscribe-text-wrapper">
+      <div class="title-text-wrapper">
+        <h2 class="subscribe-title">JOIN OUR COFFEE COMMUNITY</h2>
+        <p class="subscribe-section-text">
+          Experience the joy of coffee delivered right to your door. Sign up
+          today!
+        </p>
+      </div>
+      <form class="subscribe-form">
+        <div class="input-wrapper">
+          <input
+            class="subscribe-input"
+            name="email"
+            id="email"
+            type="email"
+            placeholder="Your Email Here"
+            required
+          />
+          <button id="subscribe-btn" class="subscribe-button" type="submit">
+            Subscribe
+            <svg class="subscribe-button-icon" width="24" height="24">
+              <use href="/img/images.svg#icon-chevrons-right"></use>
+            </svg>
+          </button>
+        </div>
+        <!--<div  class="input-error-text">Error Text</div> -->
+        <label class="subscribe-label-text" for="email"
+          >By clicking Get Started, you agree to our Terms and Conditions</label
+        >
+      </form>
+    </div>
+    <div class="subscribe-image-wrapper">
+      <picture>
+        <!-- desktop -->
+        <source
+          media="(min-width:1440px)"
+          srcset="
+            ./img/desktop/subscribe-img-desktop@1x-min.png 1x,
+            ./img/desktop/subscribe-img-desktop@2x-min.png 2x
+          "
+        />
+
+        <!-- tablet -->
+        <source
+          media="(min-width:768px)"
+          srcset="
+            ./img/tabelet/subscribe-img-tablet@1x.png 1x,
+            ./img/tabelet/subscribe-img-tablet@2x.png 2x
+          "
+        />
+
+        <!-- mobile -->
+        <source
+          media="(max-width:767px)"
+          srcset="
+            ./img/mobile/subscribe-img-phone@1x.png 1x,
+            ./img/mobile/subscribe-img-phone@2x.png 2x
+          "
+        />
+        <img
+          loading="lazy"
+          class="subscribe-picture kenburns-top"
+          src="./img/desktop/subscribe-img-desktop@1x-min.png"
+          alt="subscribe-picture"
+        />
+      </picture>
+    </div>
+  </div>
+</section>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="feedback" id="testimonial">
+        <div class="container feedback-container">
+          <h2 class="feedback-title">What our visitors say</h2>
+          <ul class="feedback-list">
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "Every cup feels like a warm hug! I&rsquo;m addicted to their
+                  seasonal flavors!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">Name Surname</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "CoffeeJoy is my go-to place for a perfect cup of coffee! The
+                  ambiance is so inviting, and the baristas are always
+                  friendly."
+                </p>
+              </div>
+              <p class="feedback-stars-name">Alice Johnson</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "I love the variety of blends offered at CoffeeJoy. Every
+                  visit feels like a new experience!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">Michael Smith</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "The pastries are to die for! I can&rsquo;t resist pairing
+                  them with my favorite latte. Highly recommend this spot!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">Emily Davis</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "A cozy little gem! CoffeeJoy has the best cold brew in town.
+                  I come here every weekend!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">James Brown</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "The atmosphere is perfect for working or relaxing with
+                  friends. Their Wi-Fi is fast too!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">Sarah Wilson</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "I&rsquo;m addicted to their seasonal flavors! Each one is
+                  crafted with such care and creativity."
+                </p>
+              </div>
+              <p class="feedback-stars-name">Chris Lee</p>
+            </li>
+            <li class="feedback-item">
+              <div class="feedback-wrapper">
+                <div class="feedback-stars">
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-icon active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-balsck-star"></use>
+                  </svg>
+                  <svg
+                    class="feedback-stars-white active"
+                    width="20"
+                    height="19"
+                  >
+                    <use href="/img/images.svg#icon-star"></use>
+                  </svg>
+                </div>
+                <p class="feedback-stars-text">
+                  "I appreciate how they source their coffee beans sustainably.
+                  It's great to support such an ethical business!"
+                </p>
+              </div>
+              <p class="feedback-stars-name">Patricia Taylor</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Location -->
+      <section class="our-location" id="location">
+        <div class="container container-location">
+          <div class="title-wrapper">
+            <p class="main-list-title">Find</p>
+            <div class="main-info">
+              <h2 class="main-location-title">Location</h2>
+              <p class="main-location-text">
+                Visit us at our cozy coffee shop!
+              </p>
+            </div>
+
+            <div class="location-info">
+              <ul class="location-item">
+                <li class="location-list">
+                  <span class="location-icons">
+                    <svg width="32" height="32">
+                      <use href="/img/images.svg#icon-envelope"></use>
+                    </svg>
+                  </span>
+                  <h3 class="list-title">Email</h3>
+                  <a class="location-link" href="mailto:hello@coffeejoy.com">
+                    hello@coffeejoy.com
+                  </a>
+                </li>
+                <li class="location-list">
+                  <span class="location-icons">
+                    <svg width="32" height="32">
+                      <use href="/img/images.svg#icon-phone"></use>
+                    </svg>
+                  </span>
+                  <h3 class="list-title">Phone</h3>
+                  <a class="location-link" href="tel:+15551235321"
+                    >+1 (555) 123-5321</a
+                  >
+                </li>
+                <li class="location-list">
+                  <span class="location-icons">
+                    <svg width="32" height="32">
+                      <use href="/img/images.svg#icon-map"></use>
+                    </svg>
+                  </span>
+                  <h3 class="list-title">Office</h3>
+                  <address class="adress-text">
+                    263 Newbury St, Boston, MA 02116, USA
+                  </address>
+                  <div class="directions-wrapper">
+                    <a
+                      class="directions"
+                      href="https://maps.app.goo.gl/PYKhRwy8vq96Xokr9"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Google Maps location link"
+                      >Get Directions</a
+                    >
+                    <svg class="arrow-right" width="24" height="24">
+                      <use href="/img/images.svg#icon-arrow-right"></use>
+                    </svg>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="map">
+            <iframe
+              class="iframe"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2948.6691136191894!2d-71.08594152406955!3d42.34957747119387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a0f084cda31%3A0x2c61033530218739!2zMjYzIE5ld2J1cnkgU3QsIEJvc3RvbiwgTUEgMDIxMTYsINCh0L_QvtC70YPRh9C10L3RliDQqNGC0LDRgtC4INCQ0LzQtdGA0LjQutC4!5e0!3m2!1suk!2sua!4v1754053506608!5m2!1suk!2sua"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+      <div class="container footer-container">
+        <div class="footer-field">
+          <div class="footer-menu">
+            <div class="footer-logo">
+              <a href="#">
+                <svg class="footer-logo-icon">
+                  <use class="logo-part" href="/img/images.svg#icon-logo"></use>
+                </svg>
+              </a>
+            </div>
+            <address class="contacts">
+              <ul class="contacts-list">
+                <li class="contacts-item">
+                  <a
+                    class="contacts-link"
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                  >
+                    <svg class="contacts-icon">
+                      <use
+                        class="contacts-svg"
+                        href="/img/images.svg#icon-Facebook"
+                      ></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="contacts-item">
+                  <a
+                    class="contacts-link"
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                  >
+                    <svg class="contacts-icon">
+                      <use
+                        class="contacts-svg"
+                        href="/img/images.svg#icon-Instagram"
+                      ></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="contacts-item">
+                  <a
+                    class="contacts-link"
+                    href="https://x.com/"
+                    target="_blank"
+                  >
+                    <svg class="contacts-icon">
+                      <use class="contacts-svg" href="/img/images.svg#icon-X"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </address>
+          </div>
+          <nav>
+            <ul class="footer-nav-list">
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#welcome">About us</a>
+              </li>
+
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#quality">Benefits</a>
+              </li>
+
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#experience">Gallery</a>
+              </li>
+
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#testimonial">Testimonial</a>
+              </li>
+
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#location">Location</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <p class="licensed">&#169; 2025 CoffeeJoy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu container" id="mobileMenu">
+      <div class="mobile-menu-wrapper">
+        <a href="" class="header-logo">
+          <svg class="header-logo-icon" width="84" height="36">
+            <use href="/img/images.svg#icon-logo"></use>
+          </svg>
+        </a>
+
+        <button class="mobile-close-btn">
+          <svg class="mobile-close-icon" width="24" height="24">
+            <use href="/img/images.svg#icon-close-btn"></use>
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item"><a href="#welcome">About us</a></li>
+        <li class="mobile-menu-item"><a href="#quality">Benefits</a></li>
+        <li class="mobile-menu-item"><a href="#experience">Gallery</a></li>
+        <li class="mobile-menu-item"><a href="#testimonial">Testimonial</a></li>
+        <li class="mobile-menu-item"><a href="#location">Location</a></li>
+      </ul>
+    </div>
+
+    <!-- Subscribtion -->
+    <section id="subscription" class="subscription-section">
+      <div class="container subscription-container">
+        <div class="subscription-btn-close-wrapper">
+          <button class="subscription-btn-close" id="subscription-close-btn">
+            <svg class="subscription-close-icon" width="16" height="16">
+              <use href="/img/images.svg#subscription-close-icon"></use>
+            </svg>
+          </button>
+        </div>
+        <div class="subscription-content-wrapper">
+          <h2 class="subscription-title">Welcome to the world of CoffeeJoy!</h2>
+          <p class="subscription-text">
+            Fresh brews, special offers, and cozy updates are coming your way.
+          </p>
+        </div>
+
+        <picture>
+          <source
+            media="(min-width:1440px)"
+            srcset="
+              ./img/desktop/bonus-desktop@1x.png  1x,
+              ./img/desktop/bonus-desktop@2x.webp 2x
+            "
+          />
+          <source
+            media="(min-width:768px)"
+            srcset="
+              ./img/tabelet/bonus-tablet@1x.png 1x,
+              ./img/tabelet/bonus-tablet@2x.png 2x
+            "
+          />
+          <source
+            media="(max-width:767px)"
+            srcset="
+              ./img/mobile/bonus-phone@1x.png 1x,
+              ./img/mobile/bonus-phone@2x.png 2x
+            "
+          />
+
+          <img
+            loading="lazy"
+            class="subscription-img"
+            width="256"
+            height="200"
+            src="./img/desktop/bonus-desktop@1x.png"
+            alt="Image of cap of coffe and croissant and sweet-letter on table"
+          />
+        </picture>
+
+        <button class="subscription-big-btn-close">
+          <span class="subscription-btn-close-txt">Close</span>
+        </button>
+      </div>
+    </section>
+    <script src="./main.js" defer></script>
+  </body>
+</html>
